@@ -1,0 +1,15 @@
+[package]
+name = "cpui-todo"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cpui = "0.4.0"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = "symbols"
+debug = false
+panic = "abort"
